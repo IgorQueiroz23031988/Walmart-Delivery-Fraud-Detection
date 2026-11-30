@@ -261,7 +261,7 @@ Possible extensions include:
 
   # 🔗 Related Project: Machine Learning Prediction
 
-  This project was further extended through a separate Machine Learning study to evaluate whether the available delivery data could support predictive modelling of fraud-related risk patterns.
+This project was further extended through a separate Machine Learning study to evaluate whether the available delivery data could support predictive modelling of fraud-related risk patterns.
 
 While this project developed a statistical Fraud Risk Score Framework to prioritise operational risk based on individual indicators, the Machine Learning project investigates whether algorithms can learn relationships and interactions between multiple features and provide useful predictive capability.
 
