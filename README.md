@@ -259,7 +259,7 @@ Possible extensions include:
 - anomaly detection for driver behavior
 - integration with operational risk monitoring systems
 
-  # 🔗 Related Project: Machine Learning Prediction
+# 🔗 Related Project: Machine Learning Prediction
 
 This project was further extended through a separate Machine Learning study to evaluate whether the available delivery data could support predictive modelling of fraud-related risk patterns.
 
