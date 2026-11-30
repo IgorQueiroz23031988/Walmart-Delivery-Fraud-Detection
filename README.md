@@ -258,3 +258,13 @@ Possible extensions include:
 - real-time monitoring dashboards
 - anomaly detection for driver behavior
 - integration with operational risk monitoring systems
+
+  # 🔗 Related Project: Machine Learning Prediction
+
+  This project was further extended through a separate Machine Learning study to evaluate whether the available delivery data could support predictive modelling of fraud-related risk patterns.
+
+While this project developed a statistical Fraud Risk Score Framework to prioritise operational risk based on individual indicators, the Machine Learning project investigates whether algorithms can learn relationships and interactions between multiple features and provide useful predictive capability.
+
+The follow-up project includes synthetic target creation, feature engineering, model evaluation, target leakage analysis, and a comparison between the Fraud Risk Score Framework and Machine Learning approaches.
+
+👉 Explore the Walmart Delivery Fraud Prediction project
