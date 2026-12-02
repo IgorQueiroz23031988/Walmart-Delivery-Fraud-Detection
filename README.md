@@ -152,7 +152,7 @@ Since no fraud labels are available, a **Fraud Risk Score** was developed to ide
 
 ---
 
-# 🤖 Fraud Risk Simulator
+## 🤖 Fraud Risk Simulator
 
 An interactive Streamlit application was developed to simulate delivery fraud risk.
 
@@ -207,8 +207,6 @@ Streamlit application to estimate delivery risk based on input attributes
 
 ---
 
-# Project Structure
-
 ## 📁 Project Structure
 
 ```bash
@@ -250,7 +248,7 @@ Streamlit application to estimate delivery risk based on input attributes
 
 ---
 
-# 🚀 Future Improvements
+## 🚀 Future Improvements
 
 Possible extensions include:
 
@@ -259,7 +257,7 @@ Possible extensions include:
 - anomaly detection for driver behavior
 - integration with operational risk monitoring systems
 
-# 🔗 Related Project: Machine Learning Prediction
+## 🔗 Related Project: Machine Learning Prediction
 
 This project was further extended through a separate Machine Learning study to evaluate whether the available delivery data could support predictive modelling of fraud-related risk patterns.
 
