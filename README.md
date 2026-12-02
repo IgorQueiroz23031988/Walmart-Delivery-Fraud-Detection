@@ -267,4 +267,4 @@ While this project developed a statistical Fraud Risk Score Framework to priorit
 
 The follow-up project includes synthetic target creation, feature engineering, model evaluation, target leakage analysis, and a comparison between the Fraud Risk Score Framework and Machine Learning approaches.
 
-👉 Explore the Walmart Delivery Fraud Prediction project
+👉 👉 [**Explore the Walmart Delivery Fraud Prediction — Machine Learning Project**](https://github.com/IgorQueiroz23031988/Walmart-Delivery-Fraud-Prediction)
